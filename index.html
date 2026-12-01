@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><title>Dapur Kampus — Kelas Memasak</title></head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Dapur Kampus</a>
+    <nav aria-label="Navigasi utama">
+        <ul>
+            <li><a href="index.html#tentang">Tentang</a>
+            </li><li><a href="index.html#sesi">Sesi</a></li>
+            <li><a href="index.html#daftar">Daftar</a></li>
+            <li><a href="index.html#peserta">Peserta</a></li>
+            <li id="auth-link"></li>
+        </ul>
+    </nav>
+</div>
+</header>
+<main>
+
+<div class="hero">
+    <div class="wrap">
+        <div><h1>Belajar masak langsung di dapur kampus</h1>
+        <p>Kelas memasak terbuka untuk mahasiswa dan masyarakat umum. Pilih sesi dan kategori menu, lalu praktik bersama chef pengajar.</p>
+        <a class="btn" href="#daftar">Daftar sekarang</a></div>
+        <img src="assets/hero.jpg" alt="Ilustrasi wajan berisi masakan dengan uap mengepul" width="600" height="440">
+    </div>
+</div>
+
+<section id="tentang">
+    <div class="wrap">
+        <h2>Tentang kelas</h2>
+        <p>Dua hari praktik memasak dengan bahan segar, dipandu langsung oleh pengajar Tata Boga. Semua alat dan bahan disediakan panitia. Peserta membawa celemek dan semangat belajar.</p>
+        <h3>Kategori menu</h3><ul class="menu-list" id="menu-list"></ul>
+    </div>
+</section>
+
+<section id="sesi">
+    <div class="wrap">
+        <h2>Jadwal dan lokasi sesi</h2>
+        <div class="sesi-grid" id="sesi-grid"></div>
+        <p class="note" style="margin-top:1rem">Pendaftaran gratis. Kuota tiap sesi 12 orang. Datang 15 menit lebih awal.</p>
+    </div>
+</section>
+
+<section id="daftar">
+    <div class="wrap">
+    <h2>Form pendaftaran</h2>
+    <div id="feedback" role="status" aria-live="polite"></div>
+        <form id="form-daftar" novalidate>
+            <div class="field"><label for="nama">Nama lengkap</label><input id="nama" name="nama" type="text" autocomplete="name"><span class="err" id="err-nama"></span></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><span class="err" id="err-email"></span></div>
+            <div class="field"><label for="telepon">Nomor telepon</label><input id="telepon" name="telepon" type="tel" placeholder="081234567890"><span class="err" id="err-telepon"></span></div>
+            <div class="field"><label for="umur">Tanggal lahir</label><input id="umur" name="umur" type="date"><span class="err" id="err-umur"></span></div>
+            <div class="field full"><label for="pilih-sesi">Sesi</label><select id="pilih-sesi" name="sesi"></select><span class="err" id="err-sesi"></span></div>
+            <div class="field full"><fieldset id="pilih-menu-wrap"><legend>Kategori menu</legend><div id="pilih-menu"></div></fieldset><span class="err" id="err-menu"></span></div>
+            <div class="field full"><label for="alergi">Alergi makanan (opsional)</label><textarea id="alergi" name="alergi" rows="2"></textarea></div>
+            <div class="field full"><label style="font-weight:400"><input type="checkbox" name="setuju" style="width:auto"> Saya setuju mengikuti tata tertib kelas.</label><span class="err" id="err-setuju"></span></div>
+            <div class="field full"><button class="btn" id="btn-kirim" type="submit">Daftar sekarang</button></div>
+        </form>
+    </div>
+</section>
+
+<section id="peserta">
+    <div class="wrap">
+        <h2>Daftar peserta</h2>
+        <div class="table-scroll"><table><caption class="sr-only" style="position:absolute;left:-9999px">Daftar peserta terdaftar</caption>
+            <thead><tr><th scope="col">No</th><th scope="col">Nama</th><th scope="col">Sesi</th><th scope="col">Menu</th></tr></thead><tbody id="tbody"></tbody></table></div>
+        <p style="margin-top:1rem"><button class="btn alt" id="btn-reset" type="button" style="color:var(--chili)">Hapus data demo</button></p>
+    </div>
+</section>
+
+</main>
+    <footer><div class="wrap"><p>&copy; 2026 Dapur Kampus — Tugas 1 Pemrograman Web</p></div></footer>
+    <script type="module" src="js/index.js"></script>
+</body>
+</html>
